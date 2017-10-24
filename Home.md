@@ -4,4 +4,4 @@
 This wiki contains information about Club Penguin Server and it's source code.
 
 ## API
-Click here to view the [API](api) article.
+[Click here](api) to view the API article.
